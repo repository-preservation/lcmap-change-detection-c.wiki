@@ -33,3 +33,8 @@ Here is the command to use when you want to override the CCDC Docker image entry
 ```bash
 $ docker run -i -t --entrypoint=/bin/bash usgseros/debian-c-ccdc -s
 ```
+
+That being said, there are convenience ``make``targets for running a ``bash`` in the latest CCDC docker image of each supported distro, e.g.:
+
+* ``make ubuntu-bash``
+* ``make debian-bash``
