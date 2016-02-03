@@ -1,9 +1,6 @@
 Welcome to the lcmap-change-detection wiki!
 
-Setup, building, and installation:
+Pages:
 
- * [[Building]]
-
-Development:
-
+ * [[Building CCDC]]
  * [[CCDC Development]]
