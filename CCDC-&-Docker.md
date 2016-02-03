@@ -19,11 +19,18 @@ $ docker pull usgseros/ubuntu-c-ccdc
 
 ## Building the CCDC Images
 
+In some cases, such as testing new changes to CCDC, you may want to build a local Docker image instead of pulling one down from Dockerhub.
+
 The following top-level project ``make`` target will build all supported Docker images for CCDC:
 
 ```bash
 $ make docker
 ```
+
+You may build individual images with the following commands:
+
+* ``(cd docker && make debian-c-ccdc)``
+* ``(cd docker && make ubuntu-c-ccdc)``
 
 If you have permissions to publish an updated CCDC Docker image, you may do so with the following target:
 
