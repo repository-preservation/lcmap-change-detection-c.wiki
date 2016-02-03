@@ -4,7 +4,18 @@ TBD
 
 ## Downloading the CCDC Image
 
-TBD
+Executing the various ``docker run`` commands for the CCDC Docker images will automatically download the latest published images for you. However, you may want to download the images without actually running CCDC (or shelling into the images, etc.). In that case, you may download the CCDC Docker image of interest with the following command:
+
+```bash
+$ docker pull usgseros/debian-c-ccdc
+```
+
+or
+
+```bash
+$ docker pull usgseros/ubuntu-c-ccdc
+```
+
 
 ## Building the CCDC Images
 
