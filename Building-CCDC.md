@@ -1,6 +1,6 @@
 # Basics
 
-The project ``README`` provides basic information on how to build LCMAP. The short version is this:
+The project ``README`` provides basic information on how to build CCDC. The short version is this:
 
 ```
 $ make
