@@ -8,6 +8,29 @@ $ make
 
 This wiki page is for covering topics that are more focused than the general content of a ``README`` file. Some of the specific information that was originally there has been moved here instead.
 
+
+# Ubuntu Dependencies
+
+On Ubuntu, you will need the following packages installed in order to compile the
+CCDC C library:
+
+```bash
+$ sudo apt-get install build-essential
+$ sudo apt-get install libgsl0-dev libgsl0ldbl gsl-bin
+$ sudo apt-get install gfortran
+```
+
+The classification tool requires the additional installs:
+
+```bash
+$ sudo apt-get install libmatio-dev libmatio2
+```
+
+# CentOS Dependencies
+
+TBD
+
+
 # Overriding ``Makefile`` Variables
 
 The CCDC ``Makefile`` defines several variables using the override operator ``?=``, allowing you to provide different values for these via command line or environment variables. The variables are as follows:
