@@ -6,9 +6,19 @@ TBD
 
 TBD
 
-## Building the CCDC Image
+## Building the CCDC Images
 
-TBD
+The following top-level project ``make`` target will build all supported Docker images for CCDC:
+
+```bash
+$ make docker
+```
+
+If you have permissions to publish an updated CCDC Docker image, you may do so with the following target:
+
+```bash
+$ make dockerhub
+```
 
 ## Running CCDC with ``docker``
 
